@@ -13,6 +13,7 @@ Candidates get a skill profile. Companies get a live list of applicants.
 ![Vite: 6](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)
 ![Firebase: Auth and Firestore](https://img.shields.io/badge/Firebase-Auth%20and%20Firestore-ffca28?logo=firebase&logoColor=white)
 ![AI: Gemini 2.0 Flash](https://img.shields.io/badge/AI-Gemini%202.0%20Flash-4285f4?logo=googlegemini&logoColor=white)
+![awards: 1st prize](https://img.shields.io/badge/awards-1st%20prize-d4a017)
 
 **[How it works](#how-it-works)** · **[Features](#features)** · **[Run it yourself](#run-it-yourself)**
 
@@ -33,7 +34,11 @@ Candidates get a skill profile. Companies get a live list of applicants.
 
 ## Contents
 
-[The problem](#the-problem) · [How it works](#how-it-works) · [Features](#features) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not finished](#what-is-and-is-not-finished) · [Recognition](#recognition) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
+[Achievements](#achievements) · [The problem](#the-problem) · [How it works](#how-it-works) · [Features](#features) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not finished](#what-is-and-is-not-finished) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
+
+## Achievements
+
+🥇 **1st prize**, Krithoathon software hackathon, VNR VJIET (2026), for matching people by portfolio instead of ATS filters
 
 ## The problem
 
@@ -140,10 +145,6 @@ Only you can read and write your own `users` data. Any signed-in user can read `
 | Production | The Gemini proxy exists only in `npm run dev`. A live site needs a server-side proxy, which also keeps the key out of the browser |
 | Privacy | Finished profiles, including resume details, are visible to every signed-in user. Tighten this before real use |
 | Automated tests | None yet |
-
-## Recognition
-
-🥇 **1st**, Krithoathon software hackathon, VNR VJIET (2026)
 
 ## Team
 
