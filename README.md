@@ -9,11 +9,12 @@
 **Upload a resume, let AI score each skill by the evidence behind it, and see how well you match a job.**<br>
 Candidates get a skill profile. Companies get a live list of applicants.
 
+🥇 **1st prize**, Krithoathon Software Hackathon 2026, VNR VJIET
+
 ![React: 18](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
 ![Vite: 6](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)
 ![Firebase: Auth and Firestore](https://img.shields.io/badge/Firebase-Auth%20and%20Firestore-ffca28?logo=firebase&logoColor=white)
 ![AI: Gemini 2.0 Flash](https://img.shields.io/badge/AI-Gemini%202.0%20Flash-4285f4?logo=googlegemini&logoColor=white)
-![awards: 1st prize](https://img.shields.io/badge/awards-1st%20prize-d4a017)
 
 **[How it works](#how-it-works)** · **[Features](#features)** · **[Run it yourself](#run-it-yourself)**
 
@@ -34,11 +35,7 @@ Candidates get a skill profile. Companies get a live list of applicants.
 
 ## Contents
 
-[Achievements](#achievements) · [The problem](#the-problem) · [How it works](#how-it-works) · [Features](#features) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not finished](#what-is-and-is-not-finished) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
-
-## Achievements
-
-🥇 **1st prize**, Krithoathon software hackathon, VNR VJIET (2026), for matching people by portfolio instead of ATS filters
+[The problem](#the-problem) · [How it works](#how-it-works) · [Features](#features) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not finished](#what-is-and-is-not-finished) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
 
 ## The problem
 
